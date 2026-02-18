@@ -1,0 +1,7 @@
+{
+  "name": "EduManage Pro - SIMS",
+  "description": "A comprehensive School Information Management System featuring student/teacher data, digital attendance, BK journals, exam management, and automated grade processing with AI insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
